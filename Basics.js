@@ -38,7 +38,14 @@ console.log(numbered);*/
 // console.log(const5);
 // console.log(typeof const5);
 
-console.log(3+4 * 5 %3);
+// console.log(3+4 * 5 %3);
 
+// console.log("2">1);
+// console.log("2b">"2a");
+// console.log("10">"3");
+
+// console.log(null> 0);
+// console.log(null ==0);
+// console.log(null>= 0);
 
 
